@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRVSD — корзина</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="socials">
+        <img src="assets/telegram_vector.svg" alt="Telegram">
+        <img src="assets/instagram_vector.svg" alt="Instagram">
+      </div>
+      <img class="logo" src="assets/logo.svg" alt="CRVSD">
+      <div aria-hidden="true"></div>
+    </header>
+
+    <section class="content">
+      <h1 class="big-title">Корзина</h1>
+
+      <div class="cart-layout">
+        <article class="cart-item">
+          <a class="close-x" href="index.html">×</a>
+          <img src="assets/shorts.png" alt="Linkin Shorts">
+          <div class="cart-info">
+            <h2>LINKIN SHORTS</h2>
+            <p><strong>2900 р.</strong></p>
+            <p><strong>размер:</strong> M</p>
+            <p><strong>цвет:</strong> чёрный</p>
+            <p><strong>наличие:</strong> в наличии</p>
+
+            <div class="qty-row">
+              <span class="qty-label">количество:</span>
+              <div class="qty">
+                <button type="button" data-minus>−</button>
+                <span data-qty>1</span>
+                <button type="button" data-plus>+</button>
+              </div>
+            </div>
+            <a class="delete-link" href="index.html">удалить</a>
+          </div>
+        </article>
+
+        <aside>
+          <div class="summary">
+            <div class="sum-row"><span>подытог:</span><strong data-subtotal>2900 р.</strong></div>
+            <div class="sum-row"><span>доставка:</span><strong>300 р.</strong></div>
+            <div class="sum-row total"><span>итого:</span><strong data-total>3200 р.</strong></div>
+          </div>
+          <div class="checkout-actions">
+            <button class="btn btn--fill" type="button" data-checkout>оформить заказ →</button>
+            <a class="btn" href="index.html">продолжить покупки</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <a href="#">Помощь</a>
+      <img src="assets/logo.svg" alt="CRVSD">
+      <a href="#">Оферта</a>
+    </footer>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>

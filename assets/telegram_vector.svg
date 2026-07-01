@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Telegram">
+  <defs>
+    <radialGradient id="g" cx="34%" cy="26%" r="78%">
+      <stop offset="0" stop-color="#5ee7ff"/>
+      <stop offset="0.48" stop-color="#138fe6"/>
+      <stop offset="1" stop-color="#005aae"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="0 0 0 0 0.25 0 0 0 0 0.88 0 0 0 0 1 0 0 0 .65 0" result="c"/>
+      <feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#001a48" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect x="14" y="14" width="100" height="100" rx="18" fill="url(#g)" filter="url(#glow)"/>
+  <path d="M96.5 34.7 80.7 95.2c-1.2 4.5-4.5 5.5-9 3.4L48 81.2 36.7 92.1c-1.3 1.3-2.3 2.3-4.8 2.3l1.7-24.2 44-39.8c1.9-1.7-.4-2.7-3-1L20.2 63.6c-4.3 1.3-4.4 4.3-.9 5.4l14 4.4 54-34.1c2.5-1.5 4.8-.7 3 1.1L45.9 80.4l-.6 12.2 7.1-6.9 14.7 10.8c3 1.6 5.1.8 5.8-2.8l13.1-55.3c1.1-4.4-1.7-6.4-4.7-5.1z" fill="#fff" opacity=".96" filter="url(#shadow)"/>
+</svg>
